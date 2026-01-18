@@ -1,0 +1,33 @@
+<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Solid silhouette for masking - all parts filled black -->
+  
+  <!-- Main body -->
+  <ellipse cx="100" cy="95" rx="75" ry="55" fill="black"/>
+  
+  <!-- Head bump -->
+  <ellipse cx="165" cy="75" rx="30" ry="35" fill="black"/>
+  
+  <!-- Snout -->
+  <ellipse cx="185" cy="85" rx="15" ry="12" fill="black"/>
+  
+  <!-- Left ear (on head, closer to viewer) -->
+  <path d="M 140 40 Q 130 15 150 25 Q 160 30 155 45 Z" fill="black"/>
+  
+  <!-- Right ear (on head, further back) -->
+  <path d="M 165 35 Q 175 10 185 25 Q 190 35 175 45 Z" fill="black"/>
+  
+  <!-- Front leg left -->
+  <ellipse cx="55" cy="145" rx="12" ry="15" fill="black"/>
+  
+  <!-- Front leg right -->
+  <ellipse cx="90" cy="145" rx="12" ry="15" fill="black"/>
+  
+  <!-- Back leg left -->
+  <ellipse cx="115" cy="145" rx="12" ry="15" fill="black"/>
+  
+  <!-- Back leg right -->
+  <ellipse cx="145" cy="145" rx="12" ry="15" fill="black"/>
+  
+  <!-- Curly tail -->
+  <path d="M 25 85 Q 10 75 15 90 Q 20 105 10 100 Q 0 95 5 110" stroke="black" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>
